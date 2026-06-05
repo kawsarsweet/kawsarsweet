@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', function(){
     const subject = encodeURIComponent('Website enquiry from ' + (name));
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
     // change recipient if needed (currently matches index.html)
-    const recipient = 'youremail@example.com';
+    const recipient = 'kawsersweet@gmail.com';
     window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
   });
 
